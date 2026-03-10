@@ -77,7 +77,7 @@ class GetRegionList implements GetRegionListInterface
      * @param SearchCriteriaInterface|null $searchCriteria
      * @return RegionSearchResultInterface
      */
-    public function execute(SearchCriteriaInterface $searchCriteria = null): RegionSearchResultInterface
+    public function execute(?SearchCriteriaInterface $searchCriteria = null): RegionSearchResultInterface
     {
         $collection = $this->collectionFactory->create();
         if (null === $searchCriteria) {
